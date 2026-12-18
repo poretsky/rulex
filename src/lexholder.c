@@ -33,6 +33,8 @@
 
 #ifdef _WIN32
 static const char *charset = "Russian_Russia.20866";
+#elif defined(__APPLE__)
+static const char *charset = "ru_RU.KOI8-R";
 #else
 static const char *charset = "ru_RU.koi8r";
 #endif
